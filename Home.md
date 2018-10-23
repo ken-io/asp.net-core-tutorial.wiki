@@ -9,3 +9,6 @@ ASP.NET Core 2.1 快速学习、入门系列教程，这个入门系列教程为
 
 更多交流可以加入.NET技术交流QQ群：200897657
 
+教程地址：https://ken.io/serie/asp.net-core-2.1-tutorials
+
+
